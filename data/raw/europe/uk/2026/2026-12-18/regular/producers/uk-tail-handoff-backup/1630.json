@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "1.2",
+  "market": "uk",
+  "region": "europe",
+  "capturedAt": "2026-12-18T16:30:00.441Z",
+  "session": "regular",
+  "source": "yahoo-finance-chart",
+  "isDelayed": true,
+  "quoteStatus": "current_market_date",
+  "scheduleRule": "session-watcher",
+  "scheduledAt": "2026-12-18T16:30:00.000Z",
+  "captureDelaySeconds": 0,
+  "timingStatus": "on_time",
+  "provider": {
+    "id": "yahoo-finance",
+    "endpointType": "chart"
+  },
+  "coverage": {
+    "provider": "yahoo-finance",
+    "endpointType": "chart",
+    "expectedSymbolCount": 8,
+    "requestedSymbolCount": 8,
+    "attemptedSymbolCount": 8,
+    "capturedSymbolCount": 8,
+    "failedSymbolCount": 0,
+    "notAttemptedSymbolCount": 0,
+    "requestedSymbols": [
+      "^FTSE",
+      "TWD=X",
+      "JPY=X",
+      "KRW=X",
+      "CNY=X",
+      "SGD=X",
+      "EURUSD=X",
+      "GBPUSD=X"
+    ],
+    "capturedSymbols": [
+      "^FTSE",
+      "TWD=X",
+      "JPY=X",
+      "KRW=X",
+      "CNY=X",
+      "SGD=X",
+      "EURUSD=X",
+      "GBPUSD=X"
+    ],
+    "failedSymbols": [],
+    "notAttemptedSymbols": [],
+    "requiredSymbols": [
+      "^FTSE",
+      "TWD=X",
+      "JPY=X",
+      "KRW=X",
+      "CNY=X",
+      "SGD=X",
+      "EURUSD=X",
+      "GBPUSD=X"
+    ],
+    "optionalSymbols": [],
+    "missingRequiredSymbols": [],
+    "collectionStatus": "complete",
+    "validationStatus": "valid",
+    "publishable": true,
+    "complete": true
+  },
+  "collectionStatus": "complete",
+  "validationStatus": "valid",
+  "publishable": true,
+  "quotes": [
+    {
+      "symbol": "^FTSE",
+      "open": 10706.91015625,
+      "high": 10707.5703125,
+      "low": 10706.5703125,
+      "close": 10706.8798828125,
+      "previousClose": 10596.25,
+      "quoteAt": "2026-12-18T16:14:00.000Z",
+      "currency": "GBP"
+    },
+    {
+      "symbol": "TWD=X",
+      "open": 33.06800079345703,
+      "high": 33.06800079345703,
+      "low": 33.06800079345703,
+      "close": 33.06800079345703,
+      "previousClose": 33.105,
+      "quoteAt": "2026-12-18T16:29:41.000Z",
+      "currency": "TWD"
+    },
+    {
+      "symbol": "JPY=X",
+      "open": 161.625,
+      "high": 161.625,
+      "low": 161.625,
+      "close": 161.625,
+      "previousClose": 161.455,
+      "quoteAt": "2026-12-18T16:29:58.000Z",
+      "currency": "JPY"
+    },
+    {
+      "symbol": "KRW=X",
+      "open": 1341.449951171875,
+      "high": 1341.449951171875,
+      "low": 1341.449951171875,
+      "close": 1341.449951171875,
+      "previousClose": 1339.86,
+      "quoteAt": "2026-12-18T16:29:50.000Z",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "CNY=X",
+      "open": 6.694799900054932,
+      "high": 6.694799900054932,
+      "low": 6.694799900054932,
+      "close": 6.694799900054932,
+      "previousClose": 6.6975,
+      "quoteAt": "2026-12-18T16:28:57.000Z",
+      "currency": "CNY"
+    },
+    {
+      "symbol": "SGD=X",
+      "open": 1.3020999431610107,
+      "high": 1.3020999431610107,
+      "low": 1.3020999431610107,
+      "close": 1.3020999431610107,
+      "previousClose": 1.3005,
+      "quoteAt": "2026-12-18T16:29:59.000Z",
+      "currency": "SGD"
+    },
+    {
+      "symbol": "EURUSD=X",
+      "open": 1.0689470767974854,
+      "high": 1.0689470767974854,
+      "low": 1.0689470767974854,
+      "close": 1.0689470767974854,
+      "previousClose": 1.0731,
+      "quoteAt": "2026-12-18T16:29:43.000Z",
+      "currency": "USD"
+    },
+    {
+      "symbol": "GBPUSD=X",
+      "open": 1.2783963680267334,
+      "high": 1.2783963680267334,
+      "low": 1.2783963680267334,
+      "close": 1.2783963680267334,
+      "previousClose": 1.2791,
+      "quoteAt": "2026-12-18T16:29:43.000Z",
+      "currency": "USD"
+    }
+  ],
+  "producer": {
+    "id": "uk-tail-handoff-backup",
+    "role": "backup"
+  },
+  "quoteFreshness": {
+    "status": "rejected",
+    "complete": false,
+    "enforced": true,
+    "referenceAt": "2026-12-18T16:30:00.000Z",
+    "maxAgeSeconds": 300,
+    "oldestQuoteAgeSeconds": 960,
+    "newestQuoteAgeSeconds": 1,
+    "unreliableQuoteAtSymbols": [],
+    "staleSymbols": [
+      "^FTSE"
+    ],
+    "futureSymbols": []
+  }
+}
