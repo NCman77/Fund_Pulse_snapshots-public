@@ -1,0 +1,211 @@
+{
+  "schemaVersion": "1.2",
+  "market": "kr",
+  "region": "asia",
+  "capturedAt": "2026-12-22T04:06:16.033Z",
+  "session": "regular",
+  "source": "yahoo-finance-chart",
+  "isDelayed": true,
+  "quoteStatus": "current_market_date",
+  "scheduleRule": "session-watcher",
+  "scheduledAt": "2026-12-22T04:05:00.000Z",
+  "captureDelaySeconds": 76,
+  "timingStatus": "on_time",
+  "provider": {
+    "id": "yahoo-finance",
+    "endpointType": "chart"
+  },
+  "coverage": {
+    "provider": "yahoo-finance",
+    "endpointType": "chart",
+    "expectedSymbolCount": 11,
+    "requestedSymbolCount": 11,
+    "attemptedSymbolCount": 11,
+    "capturedSymbolCount": 11,
+    "failedSymbolCount": 0,
+    "notAttemptedSymbolCount": 0,
+    "requestedSymbols": [
+      "^KS11",
+      "102110.KS",
+      "000660.KS",
+      "009150.KS",
+      "TWD=X",
+      "JPY=X",
+      "KRW=X",
+      "CNY=X",
+      "SGD=X",
+      "EURUSD=X",
+      "GBPUSD=X"
+    ],
+    "capturedSymbols": [
+      "^KS11",
+      "102110.KS",
+      "000660.KS",
+      "009150.KS",
+      "TWD=X",
+      "JPY=X",
+      "KRW=X",
+      "CNY=X",
+      "SGD=X",
+      "EURUSD=X",
+      "GBPUSD=X"
+    ],
+    "failedSymbols": [],
+    "notAttemptedSymbols": [],
+    "requiredSymbols": [
+      "^KS11",
+      "102110.KS",
+      "000660.KS",
+      "009150.KS",
+      "TWD=X",
+      "JPY=X",
+      "KRW=X",
+      "CNY=X",
+      "SGD=X",
+      "EURUSD=X",
+      "GBPUSD=X"
+    ],
+    "optionalSymbols": [],
+    "missingRequiredSymbols": [],
+    "collectionStatus": "complete",
+    "validationStatus": "valid",
+    "publishable": true,
+    "complete": true
+  },
+  "collectionStatus": "complete",
+  "validationStatus": "valid",
+  "publishable": true,
+  "quotes": [
+    {
+      "symbol": "^KS11",
+      "open": 5194.97021484375,
+      "high": 5194.97021484375,
+      "low": 5194.97021484375,
+      "close": 5194.97021484375,
+      "previousClose": 5290.34,
+      "quoteAt": "2026-12-22T03:46:10.000Z",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "102110.KS",
+      "open": 80405,
+      "high": 80405,
+      "low": 80405,
+      "close": 80405,
+      "previousClose": 82195,
+      "quoteAt": "2026-12-22T03:46:13.000Z",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "000660.KS",
+      "open": 1189000,
+      "high": 1189000,
+      "low": 1189000,
+      "close": 1189000,
+      "previousClose": 1247000,
+      "quoteAt": "2026-12-22T03:46:15.000Z",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "009150.KS",
+      "open": 959000,
+      "high": 959000,
+      "low": 959000,
+      "close": 959000,
+      "previousClose": 1000000,
+      "quoteAt": "2026-12-22T03:46:14.000Z",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "TWD=X",
+      "open": 33.07899856567383,
+      "high": 33.07899856567383,
+      "low": 33.07899856567383,
+      "close": 33.07899856567383,
+      "previousClose": 33.012,
+      "quoteAt": "2026-12-22T04:05:40.000Z",
+      "currency": "TWD"
+    },
+    {
+      "symbol": "JPY=X",
+      "open": 161.6490020751953,
+      "high": 161.6490020751953,
+      "low": 161.6490020751953,
+      "close": 161.6490020751953,
+      "previousClose": 161.654,
+      "quoteAt": "2026-12-22T04:06:15.000Z",
+      "currency": "JPY"
+    },
+    {
+      "symbol": "KRW=X",
+      "open": 1339.97998046875,
+      "high": 1339.97998046875,
+      "low": 1339.97998046875,
+      "close": 1339.97998046875,
+      "previousClose": 1332.29,
+      "quoteAt": "2026-12-22T04:06:11.000Z",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "CNY=X",
+      "open": 6.707099914550781,
+      "high": 6.707099914550781,
+      "low": 6.707099914550781,
+      "close": 6.707099914550781,
+      "previousClose": 6.6959,
+      "quoteAt": "2026-12-22T04:06:02.000Z",
+      "currency": "CNY"
+    },
+    {
+      "symbol": "SGD=X",
+      "open": 1.3015999794006348,
+      "high": 1.3015999794006348,
+      "low": 1.3015999794006348,
+      "close": 1.3015999794006348,
+      "previousClose": 1.3002,
+      "quoteAt": "2026-12-22T04:06:15.000Z",
+      "currency": "SGD"
+    },
+    {
+      "symbol": "EURUSD=X",
+      "open": 1.069290041923523,
+      "high": 1.069290041923523,
+      "low": 1.069290041923523,
+      "close": 1.069290041923523,
+      "previousClose": 1.0709,
+      "quoteAt": "2026-12-22T04:06:09.000Z",
+      "currency": "USD"
+    },
+    {
+      "symbol": "GBPUSD=X",
+      "open": 1.2762101888656616,
+      "high": 1.2762101888656616,
+      "low": 1.2762101888656616,
+      "close": 1.2762101888656616,
+      "previousClose": 1.2774,
+      "quoteAt": "2026-12-22T04:06:09.000Z",
+      "currency": "USD"
+    }
+  ],
+  "producer": {
+    "id": "s3",
+    "role": "primary"
+  },
+  "quoteFreshness": {
+    "status": "rejected",
+    "complete": false,
+    "enforced": true,
+    "referenceAt": "2026-12-22T04:05:00.000Z",
+    "maxAgeSeconds": 300,
+    "oldestQuoteAgeSeconds": 1130,
+    "newestQuoteAgeSeconds": -75,
+    "unreliableQuoteAtSymbols": [],
+    "staleSymbols": [
+      "^KS11",
+      "102110.KS",
+      "000660.KS",
+      "009150.KS"
+    ],
+    "futureSymbols": []
+  }
+}
