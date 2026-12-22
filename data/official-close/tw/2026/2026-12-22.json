@@ -1,0 +1,607 @@
+{
+  "schemaVersion": "1.0",
+  "market": "tw",
+  "date": "2026-12-22",
+  "checkedAt": "2026-12-22T12:47:53.135Z",
+  "source": {
+    "type": "official_post_close",
+    "twse": {
+      "name": "Taiwan Stock Exchange OpenAPI",
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/MI_INDEX?date=20261222&type=ALLBUT0999&response=json"
+    },
+    "tpex": {
+      "name": "Taipei Exchange OpenAPI",
+      "url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes"
+    }
+  },
+  "officialCoverage": {
+    "complete": true,
+    "expectedSymbolCount": 52,
+    "availableSymbolCount": 52
+  },
+  "publicReference": {
+    "path": "data/raw/asia/tw/2026/2026-12-22/regular/producers/s2/0430.json",
+    "capturedAt": "2026-12-22T04:30:01.682Z",
+    "scheduledAt": "2026-12-22T04:30:00.000Z"
+  },
+  "comparison": {
+    "status": "different",
+    "comparableCount": 52,
+    "matchedCount": 4,
+    "differentCount": 48
+  },
+  "symbols": [
+    {
+      "symbol": "0050.TW",
+      "venue": "TWSE",
+      "name": "元大台灣50",
+      "officialClose": 90.45,
+      "officialTradeVolume": 98901290,
+      "publicReferenceClose": 91.1500015258789,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:57.000Z",
+      "difference": 0.700002,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "1303.TW",
+      "venue": "TWSE",
+      "name": "南亞",
+      "officialClose": 191,
+      "officialTradeVolume": 79997483,
+      "publicReferenceClose": 192.5,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:00.000Z",
+      "difference": 1.5,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "2059.TW",
+      "venue": "TWSE",
+      "name": "川湖",
+      "officialClose": 5470,
+      "officialTradeVolume": 571277,
+      "publicReferenceClose": 5540,
+      "publicReferenceQuoteAt": "2026-12-22T04:08:49.000Z",
+      "difference": 70,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "2303.TW",
+      "venue": "TWSE",
+      "name": "聯電",
+      "officialClose": 85.9,
+      "officialTradeVolume": 96205148,
+      "publicReferenceClose": 85.69999694824219,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:58.000Z",
+      "difference": -0.200003,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "2308.TW",
+      "venue": "TWSE",
+      "name": "台達電",
+      "officialClose": 1060,
+      "officialTradeVolume": 9402574,
+      "publicReferenceClose": 1060,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:59.000Z",
+      "difference": 0,
+      "matchStatus": "matched"
+    },
+    {
+      "symbol": "2327.TW",
+      "venue": "TWSE",
+      "name": "國巨*",
+      "officialClose": 339.5,
+      "officialTradeVolume": 24240550,
+      "publicReferenceClose": 345.5,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:58.000Z",
+      "difference": 6,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "2330.TW",
+      "venue": "TWSE",
+      "name": "台積電",
+      "officialClose": 2145,
+      "officialTradeVolume": 23705444,
+      "publicReferenceClose": 2155,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:58.000Z",
+      "difference": 10,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "2344.TW",
+      "venue": "TWSE",
+      "name": "華邦電",
+      "officialClose": 104,
+      "officialTradeVolume": 72804411,
+      "publicReferenceClose": 104.5,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:58.000Z",
+      "difference": 0.5,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "2345.TW",
+      "venue": "TWSE",
+      "name": "智邦",
+      "officialClose": 1660,
+      "officialTradeVolume": 6296697,
+      "publicReferenceClose": 1660,
+      "publicReferenceQuoteAt": "2026-12-22T04:06:56.000Z",
+      "difference": 0,
+      "matchStatus": "matched"
+    },
+    {
+      "symbol": "2357.TW",
+      "venue": "TWSE",
+      "name": "華碩",
+      "officialClose": 790,
+      "officialTradeVolume": 3032917,
+      "publicReferenceClose": 804,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:26.000Z",
+      "difference": 14,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "2360.TW",
+      "venue": "TWSE",
+      "name": "致茂",
+      "officialClose": 952,
+      "officialTradeVolume": 2749767,
+      "publicReferenceClose": 953,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:43.000Z",
+      "difference": 1,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "2368.TW",
+      "venue": "TWSE",
+      "name": "金像電",
+      "officialClose": 646,
+      "officialTradeVolume": 13590046,
+      "publicReferenceClose": 649,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:58.000Z",
+      "difference": 3,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "2376.TW",
+      "venue": "TWSE",
+      "name": "技嘉",
+      "officialClose": 246,
+      "officialTradeVolume": 10974630,
+      "publicReferenceClose": 238,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:53.000Z",
+      "difference": -8,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "2383.TW",
+      "venue": "TWSE",
+      "name": "台光電",
+      "officialClose": 3390,
+      "officialTradeVolume": 4628659,
+      "publicReferenceClose": 3390,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:59.000Z",
+      "difference": 0,
+      "matchStatus": "matched"
+    },
+    {
+      "symbol": "2404.TW",
+      "venue": "TWSE",
+      "name": "漢唐",
+      "officialClose": 932,
+      "officialTradeVolume": 719467,
+      "publicReferenceClose": 935,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:24.000Z",
+      "difference": 3,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "2408.TW",
+      "venue": "TWSE",
+      "name": "南亞科",
+      "officialClose": 288.5,
+      "officialTradeVolume": 44684564,
+      "publicReferenceClose": 292.5,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:57.000Z",
+      "difference": 4,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "2454.TW",
+      "venue": "TWSE",
+      "name": "聯發科",
+      "officialClose": 3730,
+      "officialTradeVolume": 8101730,
+      "publicReferenceClose": 3775,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:59.000Z",
+      "difference": 45,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "2492.TW",
+      "venue": "TWSE",
+      "name": "華新科",
+      "officialClose": 222.5,
+      "officialTradeVolume": 11200622,
+      "publicReferenceClose": 225.5,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:59.000Z",
+      "difference": 3,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "3017.TW",
+      "venue": "TWSE",
+      "name": "奇鋐",
+      "officialClose": 2345,
+      "officialTradeVolume": 2762014,
+      "publicReferenceClose": 2350,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:40.000Z",
+      "difference": 5,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "3026.TW",
+      "venue": "TWSE",
+      "name": "禾伸堂",
+      "officialClose": 335,
+      "officialTradeVolume": 9295601,
+      "publicReferenceClose": 341,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:52.000Z",
+      "difference": 6,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "3036.TW",
+      "venue": "TWSE",
+      "name": "文曄",
+      "officialClose": 191.5,
+      "officialTradeVolume": 19265230,
+      "publicReferenceClose": 188.5,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:57.000Z",
+      "difference": -3,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "3037.TW",
+      "venue": "TWSE",
+      "name": "欣興",
+      "officialClose": 586,
+      "officialTradeVolume": 35725523,
+      "publicReferenceClose": 591,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:00.000Z",
+      "difference": 5,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "3044.TW",
+      "venue": "TWSE",
+      "name": "健鼎",
+      "officialClose": 502,
+      "officialTradeVolume": 2154545,
+      "publicReferenceClose": 519,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:56.000Z",
+      "difference": 17,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "3081.TWO",
+      "venue": "TPEx",
+      "name": "聯亞",
+      "officialClose": 1490,
+      "officialTradeVolume": 4854134,
+      "publicReferenceClose": 1500,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:43.000Z",
+      "difference": 10,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "3090.TW",
+      "venue": "TWSE",
+      "name": "日電貿",
+      "officialClose": 119,
+      "officialTradeVolume": 1685488,
+      "publicReferenceClose": 118.5,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:20.000Z",
+      "difference": -0.5,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "3167.TW",
+      "venue": "TWSE",
+      "name": "大量",
+      "officialClose": 525,
+      "officialTradeVolume": 4325554,
+      "publicReferenceClose": 527,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:56.000Z",
+      "difference": 2,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "3189.TW",
+      "venue": "TWSE",
+      "name": "景碩",
+      "officialClose": 393.5,
+      "officialTradeVolume": 19888751,
+      "publicReferenceClose": 398,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:56.000Z",
+      "difference": 4.5,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "3264.TWO",
+      "venue": "TPEx",
+      "name": "欣銓",
+      "officialClose": 148,
+      "officialTradeVolume": 5275466,
+      "publicReferenceClose": 149,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:14.000Z",
+      "difference": 1,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "3443.TW",
+      "venue": "TWSE",
+      "name": "創意",
+      "officialClose": 6700,
+      "officialTradeVolume": 1950134,
+      "publicReferenceClose": 6835,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:53.000Z",
+      "difference": 135,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "3481.TW",
+      "venue": "TWSE",
+      "name": "群創",
+      "officialClose": 32.1,
+      "officialTradeVolume": 46846005,
+      "publicReferenceClose": 32,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:59.000Z",
+      "difference": -0.1,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "3653.TW",
+      "venue": "TWSE",
+      "name": "健策",
+      "officialClose": 4945,
+      "officialTradeVolume": 899381,
+      "publicReferenceClose": 4910,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:52.000Z",
+      "difference": -35,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "3661.TW",
+      "venue": "TWSE",
+      "name": "世芯-KY",
+      "officialClose": 4665,
+      "officialTradeVolume": 3369848,
+      "publicReferenceClose": 4690,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:45.000Z",
+      "difference": 25,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "3665.TW",
+      "venue": "TWSE",
+      "name": "貿聯-KY",
+      "officialClose": 1265,
+      "officialTradeVolume": 2894132,
+      "publicReferenceClose": 1270,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:38.000Z",
+      "difference": 5,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "3711.TW",
+      "venue": "TWSE",
+      "name": "日月光投控",
+      "officialClose": 530,
+      "officialTradeVolume": 13655453,
+      "publicReferenceClose": 538,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:54.000Z",
+      "difference": 8,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "4958.TW",
+      "venue": "TWSE",
+      "name": "臻鼎-KY",
+      "officialClose": 278.5,
+      "officialTradeVolume": 19830792,
+      "publicReferenceClose": 280.5,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:59.000Z",
+      "difference": 2,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "5274.TWO",
+      "venue": "TPEx",
+      "name": "信驊",
+      "officialClose": 11800,
+      "officialTradeVolume": 429956,
+      "publicReferenceClose": 11885,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:55.000Z",
+      "difference": 85,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "5289.TWO",
+      "venue": "TPEx",
+      "name": "宜鼎",
+      "officialClose": 826,
+      "officialTradeVolume": 2866869,
+      "publicReferenceClose": 836,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:42.000Z",
+      "difference": 10,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "5347.TWO",
+      "venue": "TPEx",
+      "name": "世界",
+      "officialClose": 118,
+      "officialTradeVolume": 5702322,
+      "publicReferenceClose": 119.5,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:41.000Z",
+      "difference": 1.5,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "5434.TW",
+      "venue": "TWSE",
+      "name": "崇越",
+      "officialClose": 418,
+      "officialTradeVolume": 508919,
+      "publicReferenceClose": 421,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:57.000Z",
+      "difference": 3,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "5536.TWO",
+      "venue": "TPEx",
+      "name": "聖暉*",
+      "officialClose": 714,
+      "officialTradeVolume": 756356,
+      "publicReferenceClose": 716,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:23.000Z",
+      "difference": 2,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "6147.TWO",
+      "venue": "TPEx",
+      "name": "頎邦",
+      "officialClose": 138,
+      "officialTradeVolume": 18089617,
+      "publicReferenceClose": 141,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:58.000Z",
+      "difference": 3,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "6223.TWO",
+      "venue": "TPEx",
+      "name": "旺矽",
+      "officialClose": 3295,
+      "officialTradeVolume": 1504089,
+      "publicReferenceClose": 3305,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:14.000Z",
+      "difference": 10,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "6274.TWO",
+      "venue": "TPEx",
+      "name": "台燿",
+      "officialClose": 565,
+      "officialTradeVolume": 2392048,
+      "publicReferenceClose": 575,
+      "publicReferenceQuoteAt": "2026-12-22T04:08:27.000Z",
+      "difference": 10,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "6488.TWO",
+      "venue": "TPEx",
+      "name": "環球晶",
+      "officialClose": 550,
+      "officialTradeVolume": 10825229,
+      "publicReferenceClose": 552,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:55.000Z",
+      "difference": 2,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "6515.TW",
+      "venue": "TWSE",
+      "name": "穎崴",
+      "officialClose": 2955,
+      "officialTradeVolume": 537426,
+      "publicReferenceClose": 2960,
+      "publicReferenceQuoteAt": "2026-12-22T04:08:31.000Z",
+      "difference": 5,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "6531.TW",
+      "venue": "TWSE",
+      "name": "愛普*",
+      "officialClose": 465,
+      "officialTradeVolume": 2469903,
+      "publicReferenceClose": 469.5,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:54.000Z",
+      "difference": 4.5,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "6669.TW",
+      "venue": "TWSE",
+      "name": "緯穎",
+      "officialClose": 1625,
+      "officialTradeVolume": 6582656,
+      "publicReferenceClose": 1600,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:35.000Z",
+      "difference": -25,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "7769.TW",
+      "venue": "TWSE",
+      "name": "鴻勁",
+      "officialClose": 2635,
+      "officialTradeVolume": 1134696,
+      "publicReferenceClose": 2635,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:55.000Z",
+      "difference": 0,
+      "matchStatus": "matched"
+    },
+    {
+      "symbol": "8046.TW",
+      "venue": "TWSE",
+      "name": "南電",
+      "officialClose": 494,
+      "officialTradeVolume": 3656780,
+      "publicReferenceClose": 505,
+      "publicReferenceQuoteAt": "2026-12-22T04:08:20.000Z",
+      "difference": 11,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "8299.TWO",
+      "venue": "TPEx",
+      "name": "群聯",
+      "officialClose": 1600,
+      "officialTradeVolume": 4326968,
+      "publicReferenceClose": 1585,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:52.000Z",
+      "difference": -15,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "8358.TWO",
+      "venue": "TPEx",
+      "name": "金居",
+      "officialClose": 242.5,
+      "officialTradeVolume": 8902819,
+      "publicReferenceClose": 246.5,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:59.000Z",
+      "difference": 4,
+      "matchStatus": "different"
+    },
+    {
+      "symbol": "8996.TW",
+      "venue": "TWSE",
+      "name": "高力",
+      "officialClose": 1260,
+      "officialTradeVolume": 2904057,
+      "publicReferenceClose": 1265,
+      "publicReferenceQuoteAt": "2026-12-22T04:09:51.000Z",
+      "difference": 5,
+      "matchStatus": "different"
+    }
+  ]
+}
