@@ -1,0 +1,169 @@
+{
+  "schemaVersion": "1.2",
+  "market": "sg",
+  "region": "asia",
+  "capturedAt": "2026-12-24T03:35:00.319Z",
+  "session": "regular",
+  "source": "yahoo-finance-chart",
+  "isDelayed": true,
+  "quoteStatus": "current_market_date",
+  "scheduleRule": "session-watcher",
+  "scheduledAt": "2026-12-24T03:35:00.000Z",
+  "captureDelaySeconds": 0,
+  "timingStatus": "on_time",
+  "provider": {
+    "id": "yahoo-finance",
+    "endpointType": "chart"
+  },
+  "coverage": {
+    "provider": "yahoo-finance",
+    "endpointType": "chart",
+    "expectedSymbolCount": 8,
+    "requestedSymbolCount": 8,
+    "attemptedSymbolCount": 8,
+    "capturedSymbolCount": 8,
+    "failedSymbolCount": 0,
+    "notAttemptedSymbolCount": 0,
+    "requestedSymbols": [
+      "^STI",
+      "TWD=X",
+      "JPY=X",
+      "KRW=X",
+      "CNY=X",
+      "SGD=X",
+      "EURUSD=X",
+      "GBPUSD=X"
+    ],
+    "capturedSymbols": [
+      "^STI",
+      "TWD=X",
+      "JPY=X",
+      "KRW=X",
+      "CNY=X",
+      "SGD=X",
+      "EURUSD=X",
+      "GBPUSD=X"
+    ],
+    "failedSymbols": [],
+    "notAttemptedSymbols": [],
+    "requiredSymbols": [
+      "^STI",
+      "TWD=X",
+      "JPY=X",
+      "KRW=X",
+      "CNY=X",
+      "SGD=X",
+      "EURUSD=X",
+      "GBPUSD=X"
+    ],
+    "optionalSymbols": [],
+    "missingRequiredSymbols": [],
+    "collectionStatus": "complete",
+    "validationStatus": "valid",
+    "publishable": true,
+    "complete": true
+  },
+  "collectionStatus": "complete",
+  "validationStatus": "valid",
+  "publishable": true,
+  "quotes": [
+    {
+      "symbol": "^STI",
+      "open": 4810.35986328125,
+      "high": 4810.35986328125,
+      "low": 4810.35986328125,
+      "close": 4810.35986328125,
+      "previousClose": 4806.12,
+      "quoteAt": "2026-12-24T03:19:59.000Z",
+      "currency": "SGD"
+    },
+    {
+      "symbol": "TWD=X",
+      "open": 33.10200119018555,
+      "high": 33.10200119018555,
+      "low": 33.10200119018555,
+      "close": 33.10200119018555,
+      "previousClose": 33.048,
+      "quoteAt": "2026-12-24T03:34:36.000Z",
+      "currency": "TWD"
+    },
+    {
+      "symbol": "JPY=X",
+      "open": 161.77499389648438,
+      "high": 161.77499389648438,
+      "low": 161.77499389648438,
+      "close": 161.77499389648438,
+      "previousClose": 161.767,
+      "quoteAt": "2026-12-24T03:34:58.000Z",
+      "currency": "JPY"
+    },
+    {
+      "symbol": "KRW=X",
+      "open": 1336.31005859375,
+      "high": 1336.31005859375,
+      "low": 1336.31005859375,
+      "close": 1336.31005859375,
+      "previousClose": 1336.89,
+      "quoteAt": "2026-12-24T03:34:50.000Z",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "CNY=X",
+      "open": 6.682700157165527,
+      "high": 6.682700157165527,
+      "low": 6.682700157165527,
+      "close": 6.682700157165527,
+      "previousClose": 6.6956,
+      "quoteAt": "2026-12-24T03:34:47.000Z",
+      "currency": "CNY"
+    },
+    {
+      "symbol": "SGD=X",
+      "open": 1.2991700172424316,
+      "high": 1.2991700172424316,
+      "low": 1.2991700172424316,
+      "close": 1.2991700172424316,
+      "previousClose": 1.3005,
+      "quoteAt": "2026-12-24T03:34:59.000Z",
+      "currency": "SGD"
+    },
+    {
+      "symbol": "EURUSD=X",
+      "open": 1.0689470767974854,
+      "high": 1.0689470767974854,
+      "low": 1.0689470767974854,
+      "close": 1.0689470767974854,
+      "previousClose": 1.068,
+      "quoteAt": "2026-12-24T03:34:08.000Z",
+      "currency": "USD"
+    },
+    {
+      "symbol": "GBPUSD=X",
+      "open": 1.2772208452224731,
+      "high": 1.2772208452224731,
+      "low": 1.2772208452224731,
+      "close": 1.2772208452224731,
+      "previousClose": 1.2756,
+      "quoteAt": "2026-12-24T03:34:08.000Z",
+      "currency": "USD"
+    }
+  ],
+  "producer": {
+    "id": "s2",
+    "role": "primary"
+  },
+  "quoteFreshness": {
+    "status": "rejected",
+    "complete": false,
+    "enforced": true,
+    "referenceAt": "2026-12-24T03:35:00.000Z",
+    "maxAgeSeconds": 300,
+    "oldestQuoteAgeSeconds": 901,
+    "newestQuoteAgeSeconds": 1,
+    "unreliableQuoteAtSymbols": [],
+    "staleSymbols": [
+      "^STI"
+    ],
+    "futureSymbols": []
+  }
+}
