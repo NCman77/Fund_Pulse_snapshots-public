@@ -1,0 +1,167 @@
+{
+  "schemaVersion": "1.2",
+  "market": "sg",
+  "region": "asia",
+  "capturedAt": "2027-01-01T02:05:20.862Z",
+  "session": "regular",
+  "source": "yahoo-finance-chart",
+  "isDelayed": true,
+  "quoteStatus": "current_market_date",
+  "scheduleRule": "session-watcher",
+  "scheduledAt": "2027-01-01T02:05:00.000Z",
+  "captureDelaySeconds": 21,
+  "timingStatus": "on_time",
+  "provider": {
+    "id": "yahoo-finance",
+    "endpointType": "chart"
+  },
+  "coverage": {
+    "provider": "yahoo-finance",
+    "endpointType": "chart",
+    "expectedSymbolCount": 8,
+    "requestedSymbolCount": 8,
+    "attemptedSymbolCount": 8,
+    "capturedSymbolCount": 7,
+    "failedSymbolCount": 1,
+    "notAttemptedSymbolCount": 0,
+    "requestedSymbols": [
+      "^STI",
+      "TWD=X",
+      "JPY=X",
+      "KRW=X",
+      "CNY=X",
+      "SGD=X",
+      "EURUSD=X",
+      "GBPUSD=X"
+    ],
+    "capturedSymbols": [
+      "TWD=X",
+      "JPY=X",
+      "KRW=X",
+      "CNY=X",
+      "SGD=X",
+      "EURUSD=X",
+      "GBPUSD=X"
+    ],
+    "failedSymbols": [
+      "^STI"
+    ],
+    "notAttemptedSymbols": [],
+    "requiredSymbols": [
+      "^STI",
+      "TWD=X",
+      "JPY=X",
+      "KRW=X",
+      "CNY=X",
+      "SGD=X",
+      "EURUSD=X",
+      "GBPUSD=X"
+    ],
+    "optionalSymbols": [],
+    "missingRequiredSymbols": [
+      "^STI"
+    ],
+    "collectionStatus": "partial",
+    "validationStatus": "missing_required_symbols",
+    "publishable": false,
+    "complete": false
+  },
+  "collectionStatus": "partial",
+  "validationStatus": "missing_required_symbols",
+  "publishable": false,
+  "quotes": [
+    {
+      "symbol": "TWD=X",
+      "open": 33.11399841308594,
+      "high": 33.11399841308594,
+      "low": 33.11399841308594,
+      "close": 33.11399841308594,
+      "previousClose": 33.114,
+      "quoteAt": "2026-12-31T23:18:56.000Z",
+      "currency": "TWD"
+    },
+    {
+      "symbol": "JPY=X",
+      "open": 162.75,
+      "high": 162.75,
+      "low": 162.75,
+      "close": 162.75,
+      "previousClose": 162.75,
+      "quoteAt": "2026-12-31T22:02:11.000Z",
+      "currency": "JPY"
+    },
+    {
+      "symbol": "KRW=X",
+      "open": 1330.31005859375,
+      "high": 1330.31005859375,
+      "low": 1330.31005859375,
+      "close": 1330.31005859375,
+      "previousClose": 1330.3,
+      "quoteAt": "2026-12-31T23:18:56.000Z",
+      "currency": "KRW"
+    },
+    {
+      "symbol": "CNY=X",
+      "open": 6.66540002822876,
+      "high": 6.66540002822876,
+      "low": 6.66540002822876,
+      "close": 6.66540002822876,
+      "previousClose": 6.6543,
+      "quoteAt": "2026-12-31T23:18:56.000Z",
+      "currency": "CNY"
+    },
+    {
+      "symbol": "SGD=X",
+      "open": 1.3041000366210938,
+      "high": 1.3041000366210938,
+      "low": 1.3041000366210938,
+      "close": 1.3041000366210938,
+      "previousClose": 1.3041,
+      "quoteAt": "2027-01-01T02:00:30.000Z",
+      "currency": "SGD"
+    },
+    {
+      "symbol": "EURUSD=X",
+      "open": 1.0539628267288208,
+      "high": 1.0539628267288208,
+      "low": 1.0539628267288208,
+      "close": 1.0539628267288208,
+      "previousClose": 1.054,
+      "quoteAt": "2026-12-31T22:29:44.000Z",
+      "currency": "USD"
+    },
+    {
+      "symbol": "GBPUSD=X",
+      "open": 1.2677162885665894,
+      "high": 1.2677162885665894,
+      "low": 1.2677162885665894,
+      "close": 1.2677162885665894,
+      "previousClose": 1.2677,
+      "quoteAt": "2026-12-31T22:29:44.000Z",
+      "currency": "USD"
+    }
+  ],
+  "producer": {
+    "id": "s1",
+    "role": "primary"
+  },
+  "quoteFreshness": {
+    "status": "rejected",
+    "complete": false,
+    "enforced": true,
+    "referenceAt": "2027-01-01T02:05:00.000Z",
+    "maxAgeSeconds": 300,
+    "oldestQuoteAgeSeconds": 14569,
+    "newestQuoteAgeSeconds": 270,
+    "unreliableQuoteAtSymbols": [],
+    "staleSymbols": [
+      "TWD=X",
+      "JPY=X",
+      "KRW=X",
+      "CNY=X",
+      "EURUSD=X",
+      "GBPUSD=X"
+    ],
+    "futureSymbols": []
+  }
+}
